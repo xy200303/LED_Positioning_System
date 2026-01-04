@@ -1,0 +1,14 @@
+{
+    "led_spacing": 2.0,
+    "led_height": 2.5,
+    "receiver_height": 0.1,
+    "sample_rate": 10000,
+    "duration": 0.1,
+    "duty_cycle": 0.5,
+    "record_interval": 0.1,
+    "max_points": 1000,
+    "auto_clear": true,
+    "trajectory_color": "green",
+    "trajectory_width": 2,
+    "real_time_calc": true
+}
