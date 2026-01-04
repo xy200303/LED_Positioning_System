@@ -1641,7 +1641,7 @@ class LEDRoomVisualizer(QMainWindow):
         <h2 style='color: #007BFF;'>LED室内定位系统仿真软件 (PyQt6版)</h2>
         <p><b>版本:</b> v1.1.0</p>
         <p><b>版权所有 (C) 2026 小云</b></p>
-        <p><b>GitHub:</b> <a href='https://github.com/xy200303'>https://github.com/xy200303</a></p>
+        <p><b>GitHub:</b> <a href='https://github.com/xy200303/LED_Positioning_System'>https://github.com/xy200303/LED_Positioning_System</a></p>
         <hr>
         <p><b>主要功能:</b></p>
         <ul>
